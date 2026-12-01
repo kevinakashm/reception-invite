@@ -124,7 +124,7 @@ export default function Home() {
 
               <p className="event-date">TUESDAY, 15 DECEMBER 2026</p>
               <h2 className="venue-name">K. C. Thirumana Mandapam</h2>
-              <p className="time-line">7:00 PM TO 9:00 PM</p>
+              <p className="time-line">6:00 PM TO 9:00 PM</p>
 
               <p className="address">
                 Marudhamalai Rd, Karai Gounder Layout, Mappillai Layout, Kongu Nagar,
